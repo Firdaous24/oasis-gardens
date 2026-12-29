@@ -2,6 +2,8 @@
 
 Site vitrine responsive que j'ai conçu et développé pour **Oasis Gardens**, une entreprise d'aménagement de jardins à Dubaï… qui n'existe pas. C'est un projet de démonstration : le nom, les avis clients, les chiffres et les coordonnées sont fictifs, les boutons d'appel et WhatsApp ouvrent un aperçu, et les formulaires n'envoient rien.
 
+Site en ligne : https://firdaous24.github.io/oasis-gardens/
+
 ![Page d'accueil sur ordinateur et sur mobile](docs/capture-accueil.jpg)
 
 ## Pages
@@ -75,7 +77,15 @@ Les principaux réglages sont en haut de `build.py` :
 
 ## Mise en ligne
 
-Le site est statique et tous les liens internes sont relatifs : il peut être publié tel quel sur GitHub Pages, Netlify ou Vercel. Pour une adresse en sous-dossier (par exemple `utilisateur.github.io/oasis-gardens/`), je relance `build.py` avec `SITE_ROOT=/oasis-gardens/` pour que la page 404 trouve sa feuille de style à n'importe quelle profondeur.
+Le site est statique et tous les liens internes sont relatifs : il peut être publié tel quel sur GitHub Pages, Netlify ou Vercel.
+
+Il est publié avec GitHub Pages depuis la branche `main`. Comme l'adresse est dans un sous-dossier (`/oasis-gardens/`), je génère les pages avec ces deux variables, pour que la page 404 trouve sa feuille de style à n'importe quelle profondeur et que l'adresse canonique, le sitemap et l'image d'aperçu utilisent la bonne adresse :
+
+```bash
+SITE_ROOT=/oasis-gardens/ SITE_URL=https://firdaous24.github.io/oasis-gardens/ python build.py
+```
+
+Sous Windows PowerShell : `$env:SITE_ROOT="/oasis-gardens/"; $env:SITE_URL="https://firdaous24.github.io/oasis-gardens/"; python build.py`. Dans Git Bash, ajouter `MSYS_NO_PATHCONV=1` devant la commande, sinon `/oasis-gardens/` est transformé en chemin Windows.
 
 ## Crédits
 

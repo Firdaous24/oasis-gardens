@@ -3,25 +3,25 @@
 <!-- DEMO: every page also carries <meta name="robots" content="noindex,nofollow">, so search engines
      will not index it. At go-live set DEMO = False in build.py and rebuild. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://oasis-gardens.example/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://oasis-gardens.example/about.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://oasis-gardens.example/services.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://oasis-gardens.example/service-garden-design.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://oasis-gardens.example/service-planting.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://oasis-gardens.example/service-irrigation.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://oasis-gardens.example/service-maintenance.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://oasis-gardens.example/service-terraces.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://oasis-gardens.example/service-lighting.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://oasis-gardens.example/faq.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://oasis-gardens.example/blog.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://oasis-gardens.example/article-shade.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://oasis-gardens.example/article-water.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://oasis-gardens.example/article-terrace-guide.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://oasis-gardens.example/article-heat-plants.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://oasis-gardens.example/article-mulch-soil.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://oasis-gardens.example/article-path-lighting.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://oasis-gardens.example/contact.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://oasis-gardens.example/quote.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://oasis-gardens.example/privacy.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://oasis-gardens.example/terms.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://firdaous24.github.io/oasis-gardens/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://firdaous24.github.io/oasis-gardens/about.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://firdaous24.github.io/oasis-gardens/services.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://firdaous24.github.io/oasis-gardens/service-garden-design.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://firdaous24.github.io/oasis-gardens/service-planting.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://firdaous24.github.io/oasis-gardens/service-irrigation.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://firdaous24.github.io/oasis-gardens/service-maintenance.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://firdaous24.github.io/oasis-gardens/service-terraces.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://firdaous24.github.io/oasis-gardens/service-lighting.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://firdaous24.github.io/oasis-gardens/faq.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://firdaous24.github.io/oasis-gardens/blog.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://firdaous24.github.io/oasis-gardens/article-shade.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://firdaous24.github.io/oasis-gardens/article-water.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://firdaous24.github.io/oasis-gardens/article-terrace-guide.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://firdaous24.github.io/oasis-gardens/article-heat-plants.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://firdaous24.github.io/oasis-gardens/article-mulch-soil.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://firdaous24.github.io/oasis-gardens/article-path-lighting.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://firdaous24.github.io/oasis-gardens/contact.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://firdaous24.github.io/oasis-gardens/quote.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://firdaous24.github.io/oasis-gardens/privacy.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://firdaous24.github.io/oasis-gardens/terms.html</loc><lastmod>2026-12-29</lastmod></url>
 </urlset>

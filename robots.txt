@@ -4,4 +4,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://oasis-gardens.example/sitemap.xml
+Sitemap: https://firdaous24.github.io/oasis-gardens/sitemap.xml
